@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+if [ "$1" = "configure" ]; then
+    cp /usr/share/backgrounds/basalt-light-1.jpg /usr/share/backgrounds/basalt-default.jpg
+    ln -sf /usr/share/backgrounds/basalt-default.jpg /usr/share/wallpapers/basalt-default.jpg
+fi
+#DEBHELPER#
+exit 0

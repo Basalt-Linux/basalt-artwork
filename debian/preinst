@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+rm -f /usr/share/backgrounds/basalt-default.jpg
+rm -f /usr/share/wallpapers/basalt-default.jpg
+#DEBHELPER#
+exit 0
