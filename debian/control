@@ -10,5 +10,5 @@ Architecture: all
 Depends: ${misc:Depends}
 Description: Default wallpaper backgrounds for Basalt Linux
  Wallpapers for the Basalt Linux KDE edition: three light and
- three dark backgrounds, installed to /usr/share/backgrounds with
- links in /usr/share/wallpapers for KDE Plasma.
+ three dark backgrounds, installed to /usr/share/backgrounds and
+ as KDE wallpaper packages in /usr/share/wallpapers.

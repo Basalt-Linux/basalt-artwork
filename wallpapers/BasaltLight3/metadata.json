@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Basalt Linux"
+            }
+        ],
+        "Id": "BasaltLight3",
+        "License": "GPL-3.0-or-later",
+        "Name": "Basalt Light 3"
+    }
+}
