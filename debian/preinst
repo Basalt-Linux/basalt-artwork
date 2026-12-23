@@ -1,6 +1,6 @@
 #!/bin/sh
 set -e
+# Remove the old default wallpaper so postinst refreshes it on upgrade.
 rm -f /usr/share/backgrounds/basalt-default.jpg
-rm -f /usr/share/wallpapers/basalt-default.jpg
 #DEBHELPER#
 exit 0
