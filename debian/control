@@ -1,0 +1,15 @@
+Source: basalt-artwork
+Section: kde
+Priority: optional
+Maintainer: Basalt Linux
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Homepage: https://gitlab.com/basalt-linux
+
+Package: basalt-artwork
+Architecture: all
+Depends: ${misc:Depends}
+Description: Default wallpaper backgrounds for Basalt Linux
+ Wallpapers for the Basalt Linux KDE edition: three light and
+ three dark backgrounds, installed to /usr/share/backgrounds with
+ links in /usr/share/wallpapers for KDE Plasma.
