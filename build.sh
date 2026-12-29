@@ -13,7 +13,7 @@ case "$1" in
     --debian|"")
         echo "Building Debian package..."
         fix_background_permissions
-        debuild -us -uc
+        dpkg-buildpackage -us -uc -b
 
         echo "Creating debs directory and moving debian artifacts..."
         mkdir -p debs
