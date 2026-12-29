@@ -2,7 +2,7 @@
 set -e
 if [ "$1" = "configure" ] || [ "$1" = "abort-upgrade" ] || [ "$1" = "abort-remove" ]; then
     if [ ! -e "/usr/share/backgrounds/basalt-default.jpg" ]; then
-        cp /usr/share/backgrounds/basalt-light-1.jpg /usr/share/backgrounds/basalt-default.jpg
+        cp /usr/share/backgrounds/basalt-dawn.jpg /usr/share/backgrounds/basalt-default.jpg
     fi
 fi
 #DEBHELPER#
